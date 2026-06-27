@@ -1,0 +1,9 @@
+# Ignore images and videos
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.mp4
+*.avi
+*.mkv
+*.mov

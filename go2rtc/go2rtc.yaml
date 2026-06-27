@@ -1,0 +1,16 @@
+api:
+  listen: ":1984"
+
+rtsp:
+  listen: ":8554"
+
+webrtc:
+  listen: ":8555/tcp"
+
+streams:
+  dahua_sub:
+    - "rtsp://admin:Minhnhat18092007!@192.168.1.115:554/cam/realmonitor?channel=1&subtype=0"
+  dahua_sub1:
+    - "rtsp://admin:Minhnhat18092007!@192.168.1.114:554/cam/realmonitor?channel=1&subtype=1"
+  dahua_main:
+    - "rtsp://admin:Minhnhat18092007!@192.168.1.115:554/cam/realmonitor?channel=1&subtype=1"
